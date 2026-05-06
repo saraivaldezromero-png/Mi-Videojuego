@@ -1,0 +1,42 @@
+body {
+  text-align: center;
+  background: linear-gradient(#001d3d, #003566);
+  color: white;
+  font-family: Arial;
+}
+
+#game {
+  width: 900px;
+  height: 500px;
+  margin: auto;
+  background: #0a2a66;
+  position: relative;
+  border: 3px solid white;
+  overflow: hidden;
+}
+
+#player {
+  width: 40px;
+  height: 40px;
+  background: yellow;
+  position: absolute;
+}
+
+.star {
+  width: 20px;
+  height: 20px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+}
+
+#mensaje {
+  position: absolute;
+  top: 40%;
+  width: 100%;
+  text-align: center;
+  font-size: 40px;
+  color: red;
+  font-weight: bold;
+  display: none;
+}
