@@ -1,6 +1,6 @@
 body {
   text-align: center;
-  background: linear-gradient(#001d3d, #003566);
+  background: linear-gradient(beige,white);
   color: white;
   font-family: Arial;
 }
@@ -9,7 +9,7 @@ body {
   width: 900px;
   height: 500px;
   margin: auto;
-  background: #0a2a66;
+  background: peru;
   position: relative;
   border: 3px solid white;
   overflow: hidden;
@@ -18,7 +18,7 @@ body {
 #player {
   width: 40px;
   height: 40px;
-  background: yellow;
+  background:pink;
   position: absolute;
 }
 
@@ -36,7 +36,7 @@ body {
   width: 100%;
   text-align: center;
   font-size: 40px;
-  color: red;
+  color: plum;
   font-weight: bold;
   display: none;
 }
